@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+沛县村界杯足球场,football,320300,320322,,116.784585,34.788225,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+动力天空足球(徐州汉朔足球俱乐部),football,320300,320305,鑫城路11-2号楼4楼,117.269241,34.262975,,,参考人均57元,,,,,,17768289106,,,true,,,5人制、7人制,09:00-21:30,,,,,,,,
+徐州市群英足球场,football,320300,320311,火花街道融创玉兰公馆东北侧160米,117.113981,34.271498,,,,,,,,,13685111136,,,true,,,5人制、7人制,07:00-22:00,,,,,,,,
+商聚路足球场,football,320300,320303,兴业路与纬三十路交叉口东南100米,117.247992,34.181383,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+徐州市晨曦足球公园,football,320300,320302,徐州市防灾公园内(西侧),117.164112,34.318784,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+神山足球俱乐部,football,320300,320381,晶江路与大桥东路交叉口北120米,118.396975,34.356225,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+徐州蓝茵足球俱乐部有限公司,football,320300,320305,高铁时代广场1号楼,117.276063,34.266899,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

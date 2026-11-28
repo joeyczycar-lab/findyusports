@@ -1,0 +1,10 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+桂林祖屿足球俱乐部,football,450300,450305,普陀路52号,110.327489,25.272959,,,,,,,,,13627723633,,,true,,,5人制、7人制,09:00-24:00,,,,,,,,
+马艺城五人制足球场,football,450300,450305,朝阳西路附近,110.32111,25.269983,,,,,,,,,13307737727,,,true,,,5人制,周一至周日 00:00-24:00,,,,,,,,
+桂林市聚星足球俱乐部,football,450300,450304,环城西一路联达商业广场1001乐园,110.27894,25.25113,,,,,,,,,18176361786,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+桂林尧山足球公园,football,450300,450303,靖江路1号,110.363519,25.292899,,,,,,,,,13978162091,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+天龙足球俱乐部,football,450300,450305,逐梦体育·GBL篮球公园西门西50米,110.307175,25.263675,,,参考人均21元,,,,,,18007831818,,,true,,,5人制、7人制,10:00-22:00,,,,,,,,
+张家里村足球场,football,450300,450302,芦笛路1-4号,110.269304,25.301408,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+亚欧足球俱乐部,football,450300,450304,植物园2号门(西门),110.273275,25.254575,,,,,,,,,18607835618,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+桂林市红色体育公园足球场,football,450300,450325,西环路73号,110.650218,25.600312,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+小江村足球场,football,450300,450312,小江村民委员会西侧250米,110.245575,24.968025,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
