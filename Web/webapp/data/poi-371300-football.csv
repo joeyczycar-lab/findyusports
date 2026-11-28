@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+汀香郡足球场,football,371300,371302,黄白河路,118.382622,35.123804,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+足球场,football,371300,371323,沂河东路,118.587221,35.756198,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+临沂市足球场,football,371300,371326,莲花山公园(西北角),117.630875,35.519425,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+后村阳光足球场,football,371300,371311,沂蒙南路与泰康路交叉口正东方向994米,118.344212,34.919993,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+兰哥足球俱乐部,football,371300,371311,南大路与湖北路交叉口北60米,118.366775,34.998925,,,,,,,,,15725784238,,,true,,,5人制、7人制,11:00-23:00,,,,,,,,
+平邑县社会足球场,football,371300,371326,银花路与滨河东路交汇处政务大厅斜对面,117.658133,35.477917,,,,,,,,,,,,true,,,5人制、7人制,06:00-22:00,,,,,,,,
+东城足球场,football,371300,371322,新二路郯城县滨河人民公园(东北角),118.405715,34.619693,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+红箭足球俱乐部(山东)有限公司,football,371300,371302,环球中心B座,118.350975,35.101325,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
