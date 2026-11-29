@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+青鸟盛地足球公园(宜昌店),football,420500,420503,中南路39号东辰体育公园内(旭东馨苑北门),111.331821,30.686301,,,参考人均43元,,,,,,0717-6560767,,,true,,,5人制、7人制,15:30-22:00,,,,,,,,
+卷桥河湿地公园足球场,football,420500,420504,江南路与双十路交叉口西460米,111.263356,30.693763,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+五峰幸福里足球场,football,420500,420529,仁和路11号,111.076559,30.133297,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+笼氏十一人制足球场,football,420500,420506,夷陵区足球公园,111.33464,30.753629,,,,,,,,,,,,true,,,11人制,,,,,,,,,
+东辰体育公园足球场,football,420500,420503,中南路39号东辰体育公园内(东北角),111.331885,30.686935,,,,,,,,,0717-6560767,,,true,,,5人制、7人制,08:30-22:00,,,,,,,,
+浩克体育室外足球场,football,420500,420502,发展大道与朝阳路交叉口西北320米,111.341258,30.733337,,,,,,,,false,,,,true,,,5人制、7人制,,,,,,,,,
+拓荒足球俱乐部,football,420500,420581,宜都市路陆城解放社区2-46-8号,111.468158,30.396619,,,,,,,,,15572756101,,,true,,,5人制、7人制,09:30-22:00,,,,,,,,

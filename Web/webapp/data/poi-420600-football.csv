@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+智投足球公园,football,420600,420602,绿洲大道鱼梁洲中央生态公园(西南角),112.198168,32.036351,,,,,,,,,19972285650,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+星空少儿足球俱乐部,football,420600,420606,民发广场长虹路店五楼,112.135725,32.039225,,,,,,,,,18672719207,,,true,,,5人制、7人制,10:00-21:00,,,,,,,,
+岘山公园足球场,football,420600,420602,环城西路181号岘山文化广场内(西侧),112.145029,32.004896,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+清溪足球场,football,420600,420606,清溪便道,112.166868,32.067502,,,,,,,,,13995764176,,,true,,,5人制、7人制,,,,,,,,,

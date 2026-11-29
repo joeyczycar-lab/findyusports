@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+太白山足球运动中心,football,610300,610326,中心大道1号,107.908238,34.150293,,,,,,,,,15029210758,,,true,,,5人制、7人制,08:00-20:00,,,,,,,,
+彩虹运动场,football,610300,610302,神农大桥下,107.134312,34.367933,,,,,,,,,18590723023,,,true,,,5人制、7人制,14:00-21:00,,,,,,,,
+宝鸡博锐青少年足球俱乐部,football,610300,610302,高新四路滨河新城东侧商铺(君悦酒店西侧),107.227585,34.352884,,,,,,,,,13892430055;15529531772,,,true,,,5人制、7人制,09:00-18:00,,,,,,,,
+高新体育公园足球场,football,610300,610302,渭河生态体育公园内(西侧),107.229225,34.354125,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+眉县足球场,football,610300,610326,西环路310号,107.738402,34.291179,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+宝成足球场,football,610300,610302,清姜路与西三路交叉口西150米,107.125125,34.349775,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

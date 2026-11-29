@@ -1,0 +1,10 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+K9足球场,football,610400,610404,渭河湖泊湿地生态公园东北,108.837896,34.384766,,,,,,,,,18591943388,,,true,,,5人制、7人制,12:00-22:00,,,,,,,,
+地建嘉信足球运动中心,football,610400,610404,安化路15号,108.790573,34.417827,,,,,,,,,17791453273,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+杨凌渭河湿地公园足球场,football,610400,610403,河堤路渭河湿地公园不孤台西200米,108.072326,34.234872,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+秦潮足球俱乐部,football,610400,610404,k9足球场,108.837808,34.384724,,,,,,,,,,,,true,,,5人制、7人制,07:00-23:30,,,,,,,,
+杨凌示范区市民中心足球场,football,610400,610403,渭惠路杨凌国际会展中心西侧,108.09295,34.26381,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+西安聚星足球俱乐部,football,610400,610402,统一西路35号,108.720054,34.297245,,,,,,,,,15929777659,,,true,,,5人制、7人制,08:00-21:00,,,,,,,,
+姜阳足球青训营,football,610400,610404,星河湾酒店对面,108.841628,34.386512,,,,,,,,,,,,true,,,5人制、7人制,09:00-18:00,,,,,,,,
+足球场,football,610400,610402,创业东路1号,108.660083,34.294707,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+儿童足球场,football,610400,610402,沈平路与沈福巷交叉口北120米,108.697725,34.326525,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

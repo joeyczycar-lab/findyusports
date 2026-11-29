@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+株洲市601社区足球场足球场,football,430200,430202,茨菇塘路与钻石路交叉口西北220米,113.156673,27.846547,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+星湘体育馆,football,430200,430211,湘山路,113.104793,27.798192,,,,,,,,,,,,true,,,5人制、7人制,10:00-22:30,,,,,,,,
+炎陵县德发老男孩足球场,football,430200,430225,G106(京广线),113.790593,26.473993,,,,,,,,,18607416898,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+宇鸥体育足球公园,football,430200,430203,南环路19号,113.138108,27.787734,,,,,,,,,0731-28687950,,,true,,,5人制、7人制,09:00-22:30,,,,,,,,
+钻石大厦足球场,football,430200,430202,茨菇塘路与钻石路交叉口西北120米,113.157625,27.846275,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+国际米兰足球俱乐部,football,430200,430203,堤升街25号新华丽服装大市场(湖南省株洲市人民路步行街店),113.157675,27.832675,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
