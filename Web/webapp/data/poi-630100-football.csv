@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+科悦憧体育传媒足球公园,football,630100,630105,经二路格桑花园内6号仓库科悦憧体育公园,101.752556,36.667664,,,,,,,,,0971-5560655;18809719392,,,true,,,5人制、7人制,09:30-21:30,,,,,,,,
+城西区体育公园室外五人制足球场,football,630100,630104,彭家寨镇南凉路东城西区体育公园(东北角),101.712691,36.637238,,,,,,,,false,,,,true,,,5人制,周一至周日 00:00-24:00,,,,,,,,
+青海西宁锐锋足球俱乐部有限公司,football,630100,630103,安宁路与福禄巷交叉口南360米,101.748946,36.596216,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
