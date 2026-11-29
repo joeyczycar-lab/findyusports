@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+大理市海巨青少年足球俱乐部,football,532900,532901,下关镇214国道,100.216487,25.621829,,,,,,,,,15752778991,,,true,,,5人制、7人制,10:00-22:00,,,,,,,,
+大理市海熙青少年足球俱乐部,football,532900,532901,榆华路14号,100.218683,25.605795,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+双燕青少年足球俱乐部,football,532900,532901,嘉士伯大道4号,100.20192,25.599029,,,,,,,,,15287875783,,,true,,,5人制、7人制,07:00-23:00,,,,,,,,
+玉湖二中足球场,football,532900,532930,纬四路与文碧路交叉口东北120米,99.963075,26.106675,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+五人制足球场,football,532900,532927,南诏镇龙岗路,100.316138,25.237493,,,,,,,,,,,,true,,,5人制,09:00-21:00,,,,,,,,
+长育村足球场,football,532900,532901,环海东路4号,100.217823,25.891467,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+城西湃飒日不落运动场,basketball,540100,540102,鲁定北路鲁定公园,91.081425,29.661206,,,,,,,,,16689008793,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+篮球场,basketball,540100,540102,金珠中路10-附9号,91.094542,29.644233,,,,,,,,,,,,true,,,,,,,,,,,,
+拉萨高新区便民篮球场,basketball,540100,540103,察古大道11号,91.086056,29.62434,,,,,,,,,,,,true,,,,,,,,,,,,
+拉萨市少年儿童活动中心篮球馆,basketball,540100,540103,察古大道与桃李大街交叉口北260米,91.089314,29.612863,,,,,,,,,,,,true,,,,,,,,,,,,

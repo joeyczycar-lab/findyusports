@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+三亚晨晖足球场,football,460200,460203,吉阳区海润路73号(原国兴体育俱乐部),109.498843,18.309299,,,,,,,,,18184647058,,,true,,,5人制、7人制,08:00-22:30,,,,,,,,
+东岸国际球场,football,460200,460203,创业东路与出彩路交叉口北260米,109.517656,18.298084,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+海棠湾运动公园足球场,football,460200,460202,海棠湾湾龙江路9号,109.73164,18.336181,,,,,,,,,13398977677,,,true,,,5人制、7人制,07:00-22:00,,,,,,,,
+回辉社区工会足球场,football,460200,460204,水蛟路8号,109.442485,18.303426,,,,,,,,,,,,true,,,5人制、7人制,18:00-22:00,,,,,,,,
+龙海风情小镇足球场,football,460200,460202,龙海二路k7-11号,109.734588,18.375313,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+海鹰足球俱乐部,football,460200,460203,迎宾路472号,109.560567,18.272888,,,,,,,,,17590770577,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
