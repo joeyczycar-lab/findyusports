@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+御河生态园足球场,football,140200,140213,永和路669号,113.331987,40.085409,,,,,,,,,,,,true,,,5人制、7人制,08:30-18:00,,,,,,,,
+文瀛足球俱乐部,football,140200,140213,文瀛南路与天泰街交叉口南340米,113.369375,40.076825,,,,,,,,,,,,true,,,5人制、7人制,08:00-19:00,,,,,,,,
+御河生态园-足球场,football,140200,140213,生态园,113.323233,40.075943,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+汇智创新城-足球场,football,140200,140215,园丰街与汇智西路交叉口东北280米,113.415455,40.112351,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+大同飞将青少年足球俱乐部,football,140200,140213,永安路辅路与开源街交叉口西南260米,113.356837,40.047002,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

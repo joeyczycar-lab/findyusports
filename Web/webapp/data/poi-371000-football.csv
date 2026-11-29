@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+至海港湾海上足球场,football,371000,371002,海滨北路与时尚大道交叉口东400米,122.129174,37.506083,,,,,,,,,0631-5226888,,,true,,,5人制、7人制,10:00-21:30,,,,,,,,
+临港足球场2号场,football,371000,371002,威海华亿塑胶有限公司附近,122.132675,37.336225,,,,,,,,,,,,true,,塑胶,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+威海临港区常州路足球场(西),football,371000,371002,周宁路1-1-2号,122.126253,37.335291,,,,,,,,,,,,true,,,5人制、7人制,08:00-17:00,,,,,,,,
+威海市临港区常州路足球场,football,371000,371002,常州路58号,122.131891,37.336417,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+秀山公园五人制足球场,football,371000,371003,秀山公园(西南角),122.040864,37.17823,,,,,,,,,,,,true,,,5人制,周一至周日 00:00-24:00,,,,,,,,
+海星足球俱乐部,football,371000,371002,高技术产业开发区文化中路68号新闻大厦,122.095338,37.515903,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

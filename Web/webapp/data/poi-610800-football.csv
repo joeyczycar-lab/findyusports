@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+榆林塞北小镇足球俱乐部,football,610800,610802,镇川镇北大街老街道吉祥巷门面房,110.103092,37.853146,,,,,,,,,15596542922,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+沙河口公园足球场,football,610800,610802,沙河路沙河公园,109.748475,38.252725,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+星之梦足球俱乐部,football,610800,610827,福乐路与自强路交叉口东南100米,110.169281,37.767186,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
