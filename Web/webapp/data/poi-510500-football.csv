@@ -1,0 +1,11 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+张坝体育公园,football,510500,510502,茜草东路288号,105.483549,28.888129,,,参考人均77元,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+玖玺府足球场,football,510500,510504,九狮路三段3号,105.39958,28.92256,,,,,,,,,,,,true,,,5人制、7人制,09:00-23:00,,,,,,,,
+外滩一号足球场,football,510500,510504,香林路二段,105.424328,28.884596,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+Bibo2.0足球场,football,510500,510502,康城路三段88号附3号,105.374337,28.897149,,,,,,,,,,,,true,,,5人制、7人制,"周一至周三,周五至周日 00:00-24:00",,,,,,,,
+恒创叁号足球俱乐部,football,510500,510504,齐胡路22号,105.415346,28.936633,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+濑溪河体育公园足球场,football,510500,510521,泸县濑溪河公园(西南角),105.396121,29.157254,,,,,,,,,,,,true,,,5人制、7人制,09:00-12:00 16:00-21:00,,,,,,,,
+四川恒创足球俱乐部,football,510500,510504,香林路三段与杜家街交叉口西南40米,105.424425,28.885225,,,参考人均63元,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+羿泓青少年足球俱乐部,football,510500,510525,景苑小区南门旁,105.78316,28.049916,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+Luzz&四季匹克球俱乐部,football,510500,510504,莲花池街道学士院馆,105.449175,28.924975,,,,,,,,,13608280644,,,true,,,5人制、7人制,,,,,,,,,
+泸州飞火竞训足球俱乐部,football,510500,510504,长桥路4号,105.40024,28.9122,,,,,,,,,13079158666,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,

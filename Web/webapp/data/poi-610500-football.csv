@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+渭南市大黄蜂足球俱乐部,football,610500,610502,鼎盛花卉市场北排17、18号,109.47837,34.518845,,,,,,,,,18392842295,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+陕西圣希足球俱乐部,football,610500,610502,丰原镇姚家村南156米,109.552963,34.457125,,,,,,,,,15399319992;18591950360,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+渭南市小老虎足球俱乐部,football,610500,610502,胜利大街与解放路交叉口东南20米,109.503227,34.50541,,,,,,,,,,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+华阴市足球青训中心,football,610500,610582,太华路足球青训中心,110.090757,34.544445,,,,,,,,,,,,true,,,5人制、7人制,14:00-23:00,,,,,,,,
+大黄蜂足球俱乐部,football,610500,610502,渭清路与乐天大街中段交叉口北440米,109.462297,34.520243,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+七号呐喊足球会所,football,610500,610581,普照路与西峙北路交叉口西南20米,110.458575,35.482625,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+七号呐喊足球会所,football,610500,610581,西峙南路与香山中路交叉口北140米,110.456725,35.472225,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+渭河生态运动公园足球场,football,610500,610502,渭河生态运动公园,109.520425,34.523075,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,

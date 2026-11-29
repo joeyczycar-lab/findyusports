@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+易盛德扬超足球基地,football,321000,321002,新万福路1912小镇,119.524058,32.425458,,,,,,,,,,,,true,,,5人制、7人制,10:00-22:00,,,,,,,,
+扬州体育公园-笼式足球场,football,321000,321003,文昌西路467号扬州体育公园(西南角),119.360588,32.389717,,,,,,,,,,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+宋夹城体育休闲公园-笼式足球场,football,321000,321003,长春路48号宋夹城体育休闲公园(扬州大运河文化旅游度假区),119.428652,32.416757,,,,,,,,,,,,true,,,5人制、7人制,07:00-21:30,,,,,,,,
+恒大冰泉扬州足球俱乐部,football,321000,321081,Y356(滨河西路),119.144217,32.285705,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+扬盛足球俱乐部,football,321000,321003,长春路48号宋夹城体育休闲公园(扬州大运河文化旅游度假区),119.428679,32.416995,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+足球迷俱乐部,football,321000,321003,昌建君悦府北门东北70米,119.368425,32.387125,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+扬州优普足球俱乐部有限公司广陵分公司,football,321000,321002,声谷路与锦华路交叉口东北140米,119.505834,32.388749,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+扬州爱踢客青少年足球俱乐部,football,321000,321003,G40沪陕高速与高桥河桥交叉口东360米,119.429642,32.348862,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,

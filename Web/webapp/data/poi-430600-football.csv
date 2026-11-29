@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+冷水铺社会足球场,football,430600,430602,冷水铺村,113.170363,29.402847,,,,,,,,,17378273381,,,true,,,5人制、7人制,09:00-23:00,,,,,,,,
+锦鑫足球公园,football,430600,430602,老垅坡路与高家巷交叉口南240米,113.139277,29.389695,,,,,,,,,,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+新景福足球场,football,430600,430626,连云路与才子路交叉口东北240米,113.608622,28.696057,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+金三角足球场,football,430600,430681,城西南路与罗城路交叉口南260米,113.067357,28.793279,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+光速足球公园,football,430600,430624,湘杨路与远大路交叉口东南140米,112.878375,28.694196,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+吉祥平江足球俱乐部,football,430600,430602,富兴鹏城,113.164525,29.366275,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

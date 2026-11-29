@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+星训绿茵足球基地,football,450500,450503,北海市检察院对面,109.162906,21.442599,,,,,,,,,18677913292,,,true,,,5人制、7人制,07:00-23:00,,,,,,,,
+北海友缘足球俱乐部,football,450500,450502,旺发路与屋仔村一巷交叉口西北40米,109.103789,21.468733,,,,,,,,,13977995900,,,true,,,5人制、7人制,08:00-23:00,,,,,,,,
+健英足球俱乐部,football,450500,450503,南珠大道与银滩大道交汇处以南,109.180324,21.430427,,,,,,,,,13789639290,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+银河足球场,football,450500,450502,北部湾西路与独树根西路交叉口西南150米,109.09168,21.465664,,,,,,,,,13977928006,,,true,,,5人制、7人制,,,,,,,,,
