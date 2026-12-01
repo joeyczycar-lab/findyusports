@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+平湖公园-足球场,football,430400,430408,一环西路与船山大道交叉口西150米,112.577604,26.906039,,,,,,,,,,,,true,,,5人制、7人制,08:30-21:30,,,,,,,,
+刘家湾足球场,football,430400,430482,074县道,112.661362,26.184637,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+特变花园小区足球场,football,430400,430406,白沙大道71号,112.649675,26.841825,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

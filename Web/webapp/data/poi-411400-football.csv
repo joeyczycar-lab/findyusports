@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+东关足球场,football,411400,411403,文庙路27号,115.62823,34.372131,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+博远足球俱乐部秦燕公园五人制足球场,football,411400,411402,秦燕公园(东北角),115.638879,34.466273,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+商丘市老友会足球俱乐部青训基地,football,411400,411403,君台路与文化路交叉口向西五十米路南,115.603671,34.42615,,,,,,,,,18637001661,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+宁陵县石桥镇焦古村足球场,football,411400,411423,商丘益子源种植农民专业合作社西北侧,115.335931,34.486557,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

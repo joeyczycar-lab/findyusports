@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+上饶市恒舟聚力足球俱乐部,football,361100,361104,广信大道东100米,117.939293,28.474903,,,,,,,,,18507930237,,,true,,,5人制、7人制,周六至周日 00:00-24:00,,,,,,,,
+致恒足球俱乐部,football,361100,361123,玉都路与博士大道交叉口西北180米,118.252781,28.683926,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+古城墙足球场,football,361100,361123,博士大道229号,118.256296,28.669082,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+玉山县临湖镇社会足球场,football,361100,361123,膳得乐酒店东侧230米,117.959145,28.654434,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

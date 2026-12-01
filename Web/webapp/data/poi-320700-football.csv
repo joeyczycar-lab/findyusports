@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+琴岛天籁滨海足球场,football,320700,320707,赣榆区黄海东路琴岛天籁观光码头入口西北角,119.214603,34.849929,,,,,,,,,,,,true,,,5人制、7人制,08:30-22:00,,,,,,,,
+连云港市劲拓足球青训基地,football,320700,320706,海连东路64-8号仓库,119.204562,34.610061,,,,,,,,,13511566776,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+西诸朝社区足球场,football,320700,320703,泰山路与华泰路交叉口南260米,119.357745,34.685492,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+桑托斯足球俱乐部,football,320700,320706,瀛洲路68号,119.211131,34.582877,,,,,,,,,19502520005,,,true,,,5人制、7人制,09:30-22:00,,,,,,,,
+猎鹰美式足球馆,football,320700,320722,明珠路与富华路交叉口西南160米,118.789325,34.536325,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+青松岭森林公园足球场,football,320700,320722,李埝乡青松岭森林公园西南角,118.56051,34.692409,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+足球场,football,320700,320707,盛世路与秦山路交叉口西北220米,119.173948,34.832375,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+爱足球仓,football,320700,320706,朐山村警务室南100米,119.179775,34.555325,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
