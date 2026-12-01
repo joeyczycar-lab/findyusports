@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+力聚体育公园,football,360400,360402,045乡道与043乡道交叉口西北480米,116.027179,29.659518,,,,,,,,,17779897777,,,true,,,5人制、7人制,08:00-23:30,,,,,,,,
+乐球足球公园,football,360400,360402,七里湖街道九瑞大道217号九江首创利池环保有限公司旁边,115.928562,29.701153,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+湖口县小草足球俱乐部,football,360400,360429,双钟镇人民政府对面,116.245831,29.724225,,,,,,,,,15007021397,,,true,,,5人制、7人制,4月至9月 周一至周日 07:00-21:00,,,,,,,,
+浔阳绿城足球,football,360400,360403,殷家畈小区北门口,116.020065,29.720009,,,,,,,,,,,,true,,,5人制、7人制,08:00-22:30,,,,,,,,
+赤燚足球公园,football,360400,360429,景湖路331号,116.257022,29.719188,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+星火体育足球青训营,football,360400,360483,锦岗路与规划三路交叉口东北420米,116.051875,29.446325,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

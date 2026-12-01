@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+澳鑫足球俱乐部,football,421000,421088,荆南大道与荆江路交汇处,112.923195,29.832244,,,参考人均83元,,,,,,13697266333,,,true,,,5人制、7人制,08:30-22:00,,,,,,,,
+临江仙公园足球场,football,421000,421003,临江仙滨江公园内(西侧),112.216216,30.321739,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+松滋市滨河公园足球场,football,421000,421087,牟家岗路312号,111.805976,30.159486,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+万豪体育足球场,football,421000,421002,东岳路15-1号,112.262443,30.347507,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+郢南村足球场,football,421000,421003,楚天路111号,112.230988,30.368353,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+翼茵足球,football,421000,421088,华容路与学府路交叉口东南220米,112.918775,29.843125,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+沃能体育|红星足球场,football,350300,350304,拱辰街道东圳东路17号红星足球场,119.024225,25.448425,,,参考人均105元,,,,,,18159115787,,,true,,,5人制、7人制,08:00-21:00,,,,,,,,
+莆田市茵驰足球俱乐部,football,350300,350304,荔园北路1559号,119.031612,25.474079,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+鼎锋足球俱乐部,football,350300,350304,东井南街274号,119.085466,25.366522,,,,,,,,,19374157009,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+莆田涌戈足球俱乐部,football,350300,350302,莆田市会计考试中心东南门北190米,119.002368,25.436866,,,,,,,,,18059446088,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+育英体育足球场,football,350300,350322,龙仙路1646号,118.680458,25.356102,,,,,,,,,18059573500,,,true,,,5人制、7人制,15:00-20:00,,,,,,,,
+逐梦足球俱乐部,football,350300,350304,东园东路与八二一中街交叉口西北120米,119.023489,25.43768,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+后井村足球场,football,350300,350322,后井村后井自然村,118.84059,25.399468,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+桂山村岩厝足球场,football,350300,350302,好喜欢烟花爆竹零售店南侧100米,119.000325,25.298525,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+梦工厂足球公园,football,350600,350603,龙文北路瑞景城(瑞景城跟毅达阳光中间),117.714515,24.519941,,,参考人均100元,,,,,,18605963266;18695759833,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+锦宅足球场,football,350600,350604,锦宅村156号对面,117.912205,24.50789,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+五动足球俱乐部东门兜基地,football,350600,350623,东门街190号,117.618964,24.106628,,,,,,,,,15260561333,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+建设乡长埔村足球运动场,football,350600,350624,309省道,117.107544,23.801334,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+福建五动足球俱乐部,football,350600,350623,欢乐岛松湖公寓附近,117.661765,23.931923,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+笼式足球场,football,350600,350627,671县道与319国道交叉口南400米,117.233658,24.86996,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+龙文区智慧体育公园足球场,football,350600,350603,蓝田街道水仙大街与湘桥路交接处东北侧龙文区智慧体育公园(西南角),117.716074,24.502212,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

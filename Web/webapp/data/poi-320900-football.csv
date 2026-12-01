@@ -1,0 +1,11 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+盐南青年体育运动公园足球场,football,320900,320902,盐南青年体育公园(西北角),120.216759,33.295575,,,,,,,,,,,,true,,,5人制、7人制,07:00-21:00,,,,,,,,
+盐龙体育公园-足球场,football,320900,320903,潘黄街道盐龙体育公园(西北角),120.113369,33.354783,,,,,,,,,,,,true,,,5人制、7人制,08:00-18:00,,,,,,,,
+凯创青少年足球俱乐部,football,320900,320904,育红路与昌平路交叉口西260米,120.430775,33.189425,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+安丰足球场,football,320900,320981,景瑞华府附近,120.400914,32.745286,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+银杏湖公园足球场,football,320900,320904,常新南路57号,120.4511,33.18486,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+富安足球场,football,320900,320981,东进路6号,120.494025,32.670625,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+通榆河营地足球场,football,320900,320902,天山路与华湖路交叉口西南180米,120.177825,33.394425,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+青年路桥洞球场,football,320900,320902,青年路高架下,120.18626,33.384458,,,参考人均80元,,,,,,18452502172,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+射阳经济开发区中心足球场,football,320900,320924,飞云路与兴创路交叉口东240米,120.195836,33.786111,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+登赢体育(恒大名都)足球场,football,320900,320903,新都路辅路与再创路交叉口东280米,120.148087,33.329332,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
