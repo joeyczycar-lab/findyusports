@@ -1,0 +1,2 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+沁雅足球运动场,football,340300,340303,蚌埠市青少年宫天桥分校北门旁,117.367975,32.945125,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

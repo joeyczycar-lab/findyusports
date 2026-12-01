@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+燃梦足球俱乐部,football,430300,430302,沿江路与新梁街交叉口东北60米,112.907858,27.85391,,,,,,,,,,,,true,,,5人制、7人制,09:00-23:00,,,,,,,,
+湖南湘成足球俱乐部,football,430300,430302,云塘街道潭州大道旁,112.933756,27.869971,,,,,,,,,17742677577,,,true,,,5人制、7人制,08:30-18:00,,,,,,,,
+湖南铭新足球俱乐部,football,430300,430304,河东大道建鑫二期12栋,112.952081,27.846791,,,,,,,,,,,,true,,,5人制、7人制,08:30-18:00,,,,,,,,

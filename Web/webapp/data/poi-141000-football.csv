@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+慕尚足球俱乐部,football,141000,141002,滨河西路与青兰线交叉口南200米,111.493037,36.106235,,,参考人均154元,,,,,,17635285943,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+哪吒足球俱乐部,football,141000,141026,一中北街与泽民南路交叉口东40米,112.243875,36.129175,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+晋襄军足球俱乐部,football,141000,141023,振兴路与观象北路交叉口西南100米,111.429321,35.878698,,,,,,,,,18335773858,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+格格屋足球体育文化发展俱乐部,football,141000,141026,府东街与月亮湾路交叉口西80米,112.252949,36.145975,,,,,,,,,,,,true,,,5人制、7人制,10:00-21:00,,,,,,,,
+永康路足球场,football,141000,141082,东环路14号,111.751336,36.563423,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+曲沃县健大足球俱乐部有限公司,football,141000,141021,乐昌镇如意北路89号,111.495807,35.640901,,,,,,,,,13835786903,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+侯马市兴力足球俱乐部,football,141000,141081,合欢街与文公路交叉口西南200米,111.393175,35.634325,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

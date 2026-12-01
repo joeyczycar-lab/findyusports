@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+森远足球俱乐部,football,410700,410711,宏力大道69号,113.858068,35.31841,,,,,,,,,15837335899,,,true,,,5人制、7人制,,,,,,,,,
+樊北村足球场,football,410700,410783,西二胡同与学前街交叉口北340米,114.642478,35.286049,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+春暖花开足球馆,football,410700,410703,南环路辅路与易东巷交叉口南200米,113.878888,35.257632,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
