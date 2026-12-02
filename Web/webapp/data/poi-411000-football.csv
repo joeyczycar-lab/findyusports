@@ -1,0 +1,10 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+中央公园足球场,football,411000,411002,青梅路中央公园芙蓉广场,113.847473,34.073505,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+禹州市老城体育公园足球场,football,411000,411081,颍河大街与幸福路交叉口西120米,113.468764,34.152762,,,,,,,,,,,,true,,,5人制、7人制,05:30-21:45,,,,,,,,
+吉祥足球场,football,411000,411025,文博西路与吉祥路交叉口东南100米,113.526357,33.853194,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+许昌中央公园五人制足球场,football,411000,411002,中央公园内(南侧),113.848425,34.053628,,,,,,,,,,,,true,,,5人制,周一至周日 00:00-24:00,,,,,,,,
+永宁街足球场,football,411000,411003,滨河路与魏庄北街交叉口西北80米,113.81453,34.129182,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+许昌经济开发区足球场,football,411000,411003,开发区实验幼儿园(三分园)附近,113.804531,33.984421,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+长葛市追风少年足球俱乐部,football,411000,411082,魏武中路与黄山路交叉口东北60米,113.821661,34.201588,,,,,,,,,16627105677,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+华冠足球俱乐部,football,411000,411082,金英路与泰山路交叉路口北30米路西,113.79285,34.198536,,,,,,,,,17337400033,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+足球运动场,football,411000,411003,鹿鸣湖-体育公园内(东侧),113.869288,34.060676,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

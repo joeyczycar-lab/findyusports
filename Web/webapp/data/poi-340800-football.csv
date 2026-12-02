@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+安徽皖美足球俱乐部,football,340800,340811,祥和路60号,117.115625,30.541425,,,,,,,,,18256605450,,,true,,,5人制、7人制,06:00-20:00,,,,,,,,
+浩克皖源五人制足球场,football,340800,340803,菱湖南路116号,117.05322,30.514249,,,,,,,,,,,,true,,,5人制,08:00-22:00,,,,,,,,
+安庆星途足球俱乐部,football,340800,340811,文苑路与九塘路交叉口东280米,117.090689,30.552145,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+四川省达州市北外星光足球公园,football,511700,511702,青杠垭路42号,107.534422,31.237977,,,,,,,,,15760695299,,,true,,,5人制、7人制,07:00-24:00,,,,,,,,
+一球成名足球场,football,511700,511703,,107.471824,31.149722,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+渠县启航足球青训俱乐部,football,511700,511725,渠江街道渠县流江河湿地公园(西北角),106.969197,30.857481,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+宣汉红专足球俱乐部,football,511700,511722,恒升院与西街交叉口北60米,107.722303,31.354788,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+渠县足球协会余家碥足球场,football,511700,511725,渠江街道渠县流江河湿地公园(西北角),106.968875,30.857325,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+达州运动公园足球场,football,511700,511702,卓达体育西南侧70米,107.452689,31.222714,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+巴山小虎足球,football,511700,511702,体育路与龙井路交叉口东北40米,107.472506,31.219292,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+双中足球场,football,511700,511722,,107.628075,31.490875,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

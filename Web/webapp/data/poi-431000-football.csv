@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+酷锐足球(五岭国际玉荷园店),football,431000,431002,民权路19号五岭国际·玉荷园,113.020762,25.765198,,,,,,,,,0735-8885857,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+盛和云顶足球馆,football,431000,431003,,113.042959,25.788894,,,,,,,,,,,,true,,,5人制、7人制,17:00-22:00,,,,,,,,
+龙潭星空足球场,football,431000,431081,阳安路390号,113.224467,25.971065,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+二完小足球场,football,431000,431026,卢阳大道与义昌大道交叉口北260米,113.684075,25.544025,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

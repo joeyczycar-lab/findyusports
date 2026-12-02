@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+宿迁楚王足球俱乐部,football,321300,321311,湖滨新区银湖广场5幢101号铺,118.279471,34.058285,,,,,,,,,13248257774;18616396255,,,true,,,5人制、7人制,09:00-18:00,,,,,,,,
+刘寨村足球运动场,football,321300,321322,北京中路18号,118.843397,34.309897,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+宿迁奇迹足球俱乐部有限公司,football,321300,321302,律师大厦2号楼,118.244012,33.956632,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
