@@ -41,6 +41,7 @@
   git -c credential.helper= -c http.version=HTTP/1.1 push origin master
   ```
   `credential.helper=` 是为了避开凭据管理器覆盖 URL 内嵌 token；`http.version=HTTP/1.1` 是为了避开本机线路上的 HTTP/2 连接重置。
+- **推送遇线路不通时的应急顺序**（2026-12-02 第十七批实测）：① 先用上条命令直接推；② 报 `Recv failure: Connection was reset` 或 `Could not connect to server` 时，先 `curl --resolve github.com:443:20.200.245.247` 验证 IP 是否 200（可用 IP：20.200.245.247、140.82.121.3；20.205.243.166 不通）；③ 若 DNS 解析的 github.com 不通而指定 IP 通，向 `C:\Windows\System32\drivers\etc\hosts` 临时追加 `<可用IP> github.com`、`ipconfig /flushdns` 后再推（本次即靠此法成功，且 hosts 生效后 `-c http.version=HTTP/1.1` 也随之通过）；④ 推送完成后还原 hosts，避免 IP 变动导致后续推送卡死。
 - **git 忽略规则**：`Web/webapp/data/poi-*.json` 与 `*.tmp` 不提交；`.csv` 与清单 md 提交。临时脚本统一命名 `.tmp-*.ts / .tmp-*.cjs`，提交前用 `Remove-Item` 清理（`*.tmp` glob 匹配不到这类命名）。
 - **前台展示**：列表接口不返回电话与营业时间，只有 `/venues/:id` 详情才返回；核验计数只看 `total`。
 - **字段不编造**：设施、地板、几人制等无来源的一律留空，不用 AI 生成内容填充。
