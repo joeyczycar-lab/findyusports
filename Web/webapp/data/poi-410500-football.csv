@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+安阳高新区社区公园足球场,football,410500,410502,弦歌大道,114.362206,36.05514,,,参考人均24元,,,,,,18603720527,,,true,,,5人制、7人制,08:00-21:00,,,,,,,,
+浩创中心商城灯光足球场,football,410500,410526,红旗路43号,114.521992,35.576778,,,,,,,,,15515109199,,,true,,,5人制、7人制,,,,,,,,,
+滑县天翼足球俱乐部,football,410500,410526,贸易路与滑州路交叉口西450米路南,114.503967,35.565356,,,参考人均103元,,,,,,16692715268,,,true,,,5人制、7人制,,,,,,,,,
+康益健足球俱乐部少年足球青训营,football,410500,410503,胜利路东南侧,114.357029,36.127038,,,,,,,,,15518790000,,,true,,,5人制、7人制,08:00-20:00,,,,,,,,
+西湖足球场,football,410500,410526,滑州路与贸易路交叉口西400米,114.50417,35.565669,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+天河足球俱乐部,football,410500,410581,振林路与政北路交叉口东南60米,113.825407,36.08451,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+无人机飞行中心社会足球场,football,410500,410503,中华路与永兴路交叉口南380米,114.389191,36.148774,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

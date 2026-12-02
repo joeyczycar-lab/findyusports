@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+泰州市体育公园足球场,football,321200,321202,海陵南路与秦淮河路交叉口东北140米,119.918313,32.420555,,,,,,,,,17552300838,,,true,,,5人制、7人制,08:30-18:00,,,,,,,,
+泰州联城足球俱乐部,football,321200,321202,海军东路9号,119.918023,32.418871,,,,,,,,,18252606566,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+新合村江畔足球场,football,321200,321282,新桥镇新合村江边,120.084375,31.965325,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+野徐8号足球场,football,321200,321203,峰汇广场附近,119.944121,32.404021,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+8号公园足球场,football,321200,321203,书香路与扬子江北路交叉口西南200米,119.881076,32.32869,,,,,,,,,,,,true,,,5人制、7人制,周一至周五 12:00-21:00,,,,,,,,
+笼式足球场,football,321200,321202,薛家塔路与西泠路交叉口东20米,119.904875,32.445825,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+知青路足球场,football,321200,321202,海陵北路732号,119.912806,32.523386,,,,,,,,,,,,true,,,5人制、7人制,周六至周日 09:00-18:00,,,,,,,,
+足球俱乐部,football,321200,321203,扬子江北路与春城路交叉口西北140米,119.883539,32.321637,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+开锋体育·河南开锋足球俱乐部,football,410200,410202,魏都路与七大街交叉口东南,114.248821,34.778209,,,,,,,,,,,,true,,,5人制、7人制,08:00-20:00,,,,,,,,
+通许县咸平公园足球场,football,410200,410222,解放路17号,114.472204,34.495626,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+城东广场足球场,football,410200,410223,城东夜市广场,114.216696,34.416294,,,,,,,,,17329225783,,,true,,,5人制、7人制,,,,,,,,,

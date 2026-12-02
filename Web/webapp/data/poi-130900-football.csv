@@ -1,0 +1,12 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+河间市瀛趣园五人制足球场,football,130900,130984,瀛州路街道四化街瀛趣园东门南侧,116.1048,38.431819,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+五人制足球场,football,130900,130903,御河路53号,116.810861,38.297975,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+河间市武垣南街五人制足球场,football,130900,130984,瀛州公园内(西侧),116.08753,38.431364,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+会友足球俱乐部,football,130900,130982,大元集团一公司北门旁,116.108868,38.7009,,,,,,,,,15532881002,,,true,,,5人制、7人制,,,,,,,,,
+鑫宸足球,football,130900,130981,北环路商贸城12栋18号,116.562729,38.102437,,,,,,,,,,,,true,,,5人制、7人制,08:30-21:00,,,,,,,,
+公益足球场,football,130900,130983,齐家务镇,117.141075,38.53001,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+足领少儿足球俱乐部,football,130900,130982,河北省沧州市任丘市东风社区东头南侧,116.12682,38.688175,,,,,,,,,13483802643,,,true,,,5人制、7人制,,,,,,,,,
+网联足球公园,football,130900,130981,安顺北街396号,116.583238,38.096372,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+河间市老林庄村五人制足球场,football,130900,130984,老林庄村村委会南,116.121589,38.466137,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+盐山凤凰公园足球场,football,130900,130925,盐山凤凰公园(西南角),117.220211,38.043723,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+足球馆,football,130900,130903,海河西路与朝阳街交叉口东南160米,116.837075,38.271625,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

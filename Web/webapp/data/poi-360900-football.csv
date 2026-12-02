@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+宜春市体育公园足球场,football,360900,360902,鼎臣路与规划路交叉口西南420米,114.352075,27.832625,,,,,,,,,,,,true,,,5人制、7人制,12:00-21:00,,,,,,,,
+上高飓风足球俱乐部,football,360900,360923,大观大道364号,114.952875,28.221875,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+言一哲体育足球场,football,360900,360925,清华大道6号,115.370841,28.841835,,,,,,,,,19070519115,,,true,,,5人制、7人制,07:30-18:30,,,,,,,,
+领峰足球,football,360900,360923,锦宁路与竞秀路交叉口东20米,114.944325,28.235975,,,,,,,,,,,,true,,,5人制、7人制,08:00-21:00,,,,,,,,
+星锐足球俱乐部,football,360900,360983,碧落路46号,115.376024,28.420156,,,,,,,,,,,,true,,,5人制、7人制,08:00-19:00,,,,,,,,
+足球场,football,360900,360922,阳乐大道与城东路交叉口东260米,114.454038,28.104301,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+南浦社区足球场,football,360900,360983,瑞阳大道与东环路交叉口东260米,115.400787,28.4423,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+百花山公园,football,360900,360902,锦绣大道77号,114.379829,27.830769,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
