@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+晋之虎足球俱乐部,football,140700,140702,体育西路东80米,112.770109,37.709112,,,,,,,,,15934422898;19935429399,,,true,,,5人制、7人制,周五 19:00-22:00,,,,,,,,
+榆社体育公园足球场,football,140700,140721,文峰街26号,112.981838,37.061876,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+茵迪足球俱乐部,football,140700,140781,北河沿街与宏顺路交叉口西北140米,111.912325,37.034575,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+山西华鹰足球俱乐部,football,140700,140703,学府星城,112.547004,37.44035,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+山西圣辉足球俱乐部有限公司,football,140700,140703,东正街与小南街交叉口东320米,112.529675,37.425675,,,参考人均28元,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

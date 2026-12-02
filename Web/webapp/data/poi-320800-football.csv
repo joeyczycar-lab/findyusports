@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+十号足球俱乐部,football,320800,320803,蓝数字产业园,119.131207,33.525301,,,参考人均49元,,,,,,18915116134,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+凤凰绿茵笼式足球场,football,320800,320812,威海路15号,119.078778,33.588804,,,,,,,,,,,,true,,,5人制、7人制,07:00-22:00,,,,,,,,
+舒华笼式足球场地,football,320800,320812,南方花园东区G5号楼东边,119.133863,33.576628,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+体彩足球俱乐部(金辉一期南门),football,320800,320812,毓秀路与文化路交叉口东南160米,119.030425,33.557175,,,,,,,,,15051385733,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+笼式足球场,football,320800,320812,五感运动公园内(南侧),119.124953,33.56304,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+海棠未来星足球青训基地,football,320800,320803,淮城镇河下估衣街125号千年古镇河下(西南角),119.131175,33.525025,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

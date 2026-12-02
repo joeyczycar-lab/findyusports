@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+麻城牛坡山足球俱乐部,football,421100,421181,朝圣路袁家河南区,115.029794,31.153292,,,参考人均78元,,,,,,19292773904,,,true,,,5人制、7人制,10:00-21:00,,,,,,,,
+黄冈市永屹足球俱乐部,football,421100,421102,新桥街148-号街坊,114.903634,30.481663,,,,,,,,,13871987733;18327219253,,,true,,,5人制、7人制,09:00-23:30,,,,,,,,
+新英足球俱乐部,football,421100,421121,江北公路a106号,114.887657,30.643683,,,,,,,,,18717177467,,,true,,,5人制、7人制,07:00-21:00,,,,,,,,
+林风足球俱乐部,football,421100,421122,杏花大道与岔环东路交叉口北100米,114.630544,31.290964,,,,,,,,,13636124088,,,true,,,5人制、7人制,,,,,,,,,
+远方足球俱乐部,football,421100,421122,胜利街与解放南街交叉口西40米,114.621265,31.286226,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+霜叶松风景区-足球场,football,421100,421102,霜叶松风景区,114.916249,30.438897,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+索可足球俱乐部,football,421100,421181,京九大道与孝感乡路交叉口东南120米,115.002982,31.160127,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
