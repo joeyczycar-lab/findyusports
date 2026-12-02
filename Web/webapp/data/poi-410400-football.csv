@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+湛河河堤足球场,football,410400,410402,光明路湛河公园内(西侧),113.299559,33.730203,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+汝州市伯乐足球俱乐部,football,410400,410482,宏翔大道与汝河北路交叉口东北480米,112.862517,34.142186,,,,,,,,,,,,true,,,5人制、7人制,06:30-08:30 18:00-20:00,,,,,,,,
+平顶山市鑫海足球俱乐部,football,410400,410403,体育村内足球场北侧,113.33944,33.731394,,,,,,,,,,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+橙光足球青训基地,football,410400,410423,鲁山篮协领航篮球馆北侧,112.920564,33.75506,,,,,,,,,15886794216,,,true,,,5人制、7人制,08:00-20:00,,,,,,,,
+红岗村足球场,football,410400,410423,红岗村民委员会东侧50米,112.873325,33.668175,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+王子足球俱乐部,football,410400,410402,长青路与新建路交叉口东南260米,113.290042,33.748262,,,,,,,,,13733933895,,,true,,,5人制、7人制,,,,,,,,,

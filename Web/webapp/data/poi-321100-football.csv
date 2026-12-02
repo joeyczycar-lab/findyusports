@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+镇江足协西口门足球基地,football,321100,321111,,119.413219,32.236097,,,,,,,,,15189180037,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+句容市曙光体育青少年足球俱乐部,football,321100,321183,华阳北路与文昌东路交叉口东北160米,119.16426,31.961725,,,,,,,,,13625268877,,,true,,,5人制、7人制,08:00-21:00,,,,,,,,
+丹阳市莱恩足球俱乐部,football,321100,321181,运河路88号,119.590687,31.991745,,,,,,,,,0511-86588998,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+丁岗平昌水系公园足球场,football,321100,321102,观塘路与烟墩山路交界处东北侧,119.696163,32.147217,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+江苏三迪梦足球俱乐部,football,321100,321102,禹山路与清平路交叉口西北60米,119.489989,32.21938,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

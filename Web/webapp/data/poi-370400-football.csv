@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+东湖壹号足球馆,football,370400,370402,恒山北路东湖经典北区西门往北100米,117.521797,34.862981,,,,,,,,,19606320888,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+枣庄坛山青训足球俱乐部,football,370400,370404,凤凰路与东环路交叉口西北180米,117.612552,34.764606,,,,,,,,,18963255989,,,true,,,5人制、7人制,08:30-17:30,,,,,,,,
+东湖公园足球场,football,370400,370402,永安镇文化西路东湖公园(西北角),117.52514,34.854845,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+枣庄魁星体育足球俱乐部,football,370400,370404,杨楼BRT车站南345米路西,117.612838,34.756862,,,,,,,,,,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+枣庄市恒致足球青训基地,football,370400,370405,广进路3919号,117.705145,34.558584,,,,,,,,,13371112270,,,true,,,5人制、7人制,,,,,,,,,
+菲特宝足球青训基地,football,370400,370402,东海路1-1号,117.539325,34.836575,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+两岸公园足球场,football,370400,370405,两岸公园,117.7422,34.576395,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+枣庄凤鸣足球俱乐部有限公司,football,370400,370403,天泰大楼,117.278225,34.797875,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
