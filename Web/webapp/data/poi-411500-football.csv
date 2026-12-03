@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+健康固始足球公园,football,411500,411525,陈元光大道148号,115.63959,32.16785,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+弋阳公园足球场,football,411500,411526,弋阳街道安泰路弋阳公园内(西侧),115.085425,32.121061,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+西九华山足球场,football,411500,411525,陈淋子镇后冲桃花岭西九华山风景区,115.805525,31.791175,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+强基体育,football,411500,411503,百花会展南门正中偏左,114.090875,32.139475,,,,,,,,,19137667953,,,true,,,5人制、7人制,08:00-20:00,,,,,,,,
+袁寨村足球场,football,411500,411503,工十四路19号,114.207136,32.150399,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

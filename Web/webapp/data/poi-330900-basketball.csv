@@ -1,0 +1,12 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+北卡篮球馆(富丽岛建材城店),basketball,330900,330902,富丽岛路318号富丽岛建材城北楼2层,122.231022,29.986163,,,,,,,,,,,,true,,,,08:30-22:00,,,,,,,,
+热浪篮球馆,basketball,330900,330902,大洋岙玉兰桥1号,122.146806,30.016058,,,,,,,,,13656806645,,,true,,,,08:00-21:00,,,,,,,,
+东山公园-篮球场,basketball,330900,330902,东山路与纺织厂路交叉口东南220米,122.122953,30.003992,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+篮球场,basketball,330900,330903,鲁家峙中洲路莲桥公园内,122.295217,29.930172,,,,,,,,,0580-3016969,,,true,,,,09:30-22:00,,,,,,,,
+舟山希尔顿酒店篮球场,basketball,330900,330903,海珠路与文康街交叉口西南240米,122.329675,29.976725,,,,,,,,,,,,true,,,,,,,,,,,,
+南岙村篮球场,basketball,330900,330903,应螺线与南岙路交叉口东南100米,122.296925,29.986425,,,,,,,,,,,,true,,,,,,,,,,,,
+艺飞篮球,basketball,330900,330902,翁洲大道与盐河中路交叉口西120米,122.066325,30.018075,,,,,,,,,,,,true,,,,,,,,,,,,
+双屿之星篮球俱乐部,basketball,330900,330903,东升村大井弯38号,122.13423,29.738991,,,,,,,,,15957079593,,,true,,,,09:00-21:00,,,,,,,,
+望海广场篮球场,basketball,330900,330922,菜园镇望海广场内,122.460327,30.728931,,,,,,,,,,,,true,,,,,,,,,,,,
+望海公园匹克球场,basketball,330900,330922,望海公园,122.454675,30.735025,,,,,,,,,,,,true,,,,,,,,,,,,
+鲁家峙红石体育公园室外篮球场(暂停营业),basketball,330900,330903,红石体育公园,122.304163,29.938204,,,,,,,,false,0580-3702335,,,true,,,,09:00-21:30,,,,,,,,
