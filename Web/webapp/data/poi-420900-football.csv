@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+杨家滩公园足球场,football,420900,420902,卧龙乡316国道滚子河大桥,113.954243,30.883366,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+利高足球俱乐部,football,420900,420902,金港奥园3栋2单元,113.929704,30.942449,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+足米(北京)奥莱足球基地,football,420900,420923,云陡线与云吴路交叉口西南500米,113.776173,31.029634,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+嘉世足球俱乐部,football,420900,420984,体育馆路与白鹤墩二巷交叉口北140米,113.835225,30.657175,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

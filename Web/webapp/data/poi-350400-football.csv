@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+济阳乡济中村足球场,football,350400,350425,,117.954287,25.534391,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+高才村足球场,football,350400,350425,湖美乡高才村36号,117.977667,25.819722,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+三化足球场,football,350400,350404,群工二路与氨一路交叉口西南180米,117.622175,26.249675,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+汤川乡溪滨村笼式足球场,football,350400,350426,汤川乡溪滨村古溪3号古溪星河旅游景区(西南角),118.475247,26.119046,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
