@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+海边灯光足球场,football,130300,130322,阿那亚小院旁,119.321095,39.657763,,,参考人均36元,,,,,,0335-2223710,,,true,,,5人制、7人制,08:00-21:00,,,,,,,,
+洋河大街足球场,football,130300,130306,紫荆路41号,119.25253,39.859476,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+足球场,football,130300,130322,滨海新大道17号如是海度假村,119.300225,39.623175,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

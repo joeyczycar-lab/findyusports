@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+潞州中盛足球俱乐部足球场,football,140400,140403,延安南路与惠丰街交叉口西北角,113.108411,36.143584,,,,,,,,,16635525080,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+海悦运动足球场,football,140400,140403,延安南路与惠丰街交叉口西北角,113.10801,36.143355,,,,,,,,,16635525080,,,true,,,5人制、7人制,08:00-23:00,,,,,,,,
+沁县北海足球场,football,140400,140430,北海东路88号沁县体育公园(东南角),112.689226,36.768719,,,,,,,,,,,,true,,,5人制、7人制,08:30-21:00,,,,,,,,
+唯美诺足球场(篮球场),football,140400,140403,南环东街178号,113.117765,36.134855,,,,,,,,,15503551086,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+紫坊村足球场,football,140400,140403,常青街道紫金西街220号,113.095255,36.201146,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

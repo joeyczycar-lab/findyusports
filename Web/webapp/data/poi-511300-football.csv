@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+蓬安县静电足球场,football,511300,511323,河舒镇,106.427911,30.946335,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+蓬安火车头足球场,football,511300,511323,凤凰大道88号,106.438214,31.018107,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+足球馆,football,511300,511302,华生东路31号,106.08582,30.830622,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+山语城足球场,football,511300,511303,逸林路与兴安路交叉口西北140米,106.135625,30.793175,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

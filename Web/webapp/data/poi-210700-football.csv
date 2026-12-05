@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+锦州市青少年足球俱乐部嘎林足球滨河路,football,210700,210711,云飞街与市府路交叉口北460米,121.148417,41.099466,,,,,,,,,18041668119,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+锦州明星体育嘎林足球,football,210700,210711,福州街4号,121.12762,41.083775,,,,,,,,,18041668119,,,true,,,5人制、7人制,08:30-21:00,,,,,,,,
+尚坤足球俱乐部,football,210700,210711,凌西大街与南康路交叉口西320米,121.105485,41.083648,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+前杨镇足球场,football,210700,210727,模范路与217省道交叉口西220米,121.254662,41.472106,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

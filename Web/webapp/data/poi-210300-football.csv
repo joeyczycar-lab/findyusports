@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+鞍山佳禾室内足球馆,football,210300,210303,联谊路与杏花街交叉口东60米,122.939184,41.086846,,,,,,,,true,0412-8247866,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+鞍钢广达足球场,football,210300,210302,和平路8号,123.000765,41.128897,,,,,,,,,,,,true,,,5人制、7人制,08:00-18:00,,,,,,,,
+世宝成足球俱乐部,football,210300,210302,高官岭巷与南三环交叉口西280米,123.016566,41.06429,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+奥海家喻足球俱乐部,football,210300,210381,新昌大街70号,122.795563,40.920328,,,,,,,,,13019607527;19520415520,,,true,,,5人制、7人制,,,,,,,,,
+足球场,football,210300,210321,恩良西路23号台安县公园内(西侧),122.415065,41.383478,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+鞍山德胜足球俱乐部有限公司,football,210300,210303,铁西九道街与启明街交叉口北40米,122.975125,41.119925,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

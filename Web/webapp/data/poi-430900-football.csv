@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+益阳奥林匹克公园-5人制足球场,football,430900,430903,康富南路30号益阳奥林匹克公园(东南角),112.359125,28.550375,,,,,,,,,,,,true,,,5人制,14:00-22:00,,,,,,,,
+梁乙足球场,football,430900,430923,梁乙路,111.642852,28.145571,,,,,,,,,,,,true,,,5人制、7人制,08:00-20:00,,,,,,,,
+小斑马体育足球青训,football,430900,430923,317省道与沿江路交叉口北120米,111.236325,28.382075,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+绿茵之星足球俱乐部,football,430900,430903,衡泉路与319国道交叉口西480米,112.462825,28.3603,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

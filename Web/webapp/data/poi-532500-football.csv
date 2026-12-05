@@ -1,0 +1,10 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+弥勒市教体局-足球场,football,532500,532504,温泉路与莲花路交叉口西140米,103.416189,24.408236,,,,,,,,,,,,true,,,5人制、7人制,09:00-22:30,,,,,,,,
+双龙桥稻田公园(五人制)足球场,football,532500,532524,稻田公园(东南角),102.798598,23.598152,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+硕利足球俱乐部,football,532500,532527,泸源大街与迎宾路交叉口北400米,103.752545,24.538374,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+建成体育足球场,football,532500,532502,江南路与智源路交叉口西南160米,103.260758,23.700162,,,,,,,,,,,,true,,,5人制、7人制,10:00-22:00,,,,,,,,
+开远市永利足球俱乐部,football,532500,532502,江南路与河滨路交叉口东260米,103.265675,23.695075,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+红河县马帮古城山地足球场公园,football,532500,532529,东兴街30号,102.423131,23.36641,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+元阳县馨程无人机足球俱乐部,football,532500,532528,南沙镇云海滨河财富中心3-102,102.836741,23.222456,,,,,,,,,18087319982,,,true,,,5人制、7人制,,,,,,,,,
+干校村足球场,football,532500,532530,勐拉干校充电站东南侧220米,103.145125,22.656075,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+与共足球俱乐部,football,532500,532504,竹园村民委员会西南侧70米,103.412375,24.111275,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
