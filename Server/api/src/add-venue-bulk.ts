@@ -107,6 +107,7 @@ async function main() {
   console.log(`🗄️  库内已有 ${existing.length} 条场地，开始查重校验...`)
 
   const valid: VenueEntity[] = []
+  const validImages: string[] = [] // 与 valid 一一对应：CSV 的 firstImage 列
   const skipped: { line: number; name: string; reason: string }[] = []
   const seenInFile = new Set<string>()
 
@@ -181,9 +182,14 @@ async function main() {
     v.hasLocker = toBool(raw.hasLocker)
     v.hasShop = toBool(raw.hasShop)
     valid.push(v)
+    validImages.push((raw.firstImage || '').trim())
   }
 
   console.log(`\n📊 校验结果: 有效 ${valid.length} 条, 跳过 ${skipped.length} 条`)
+  if (headers.includes('firstImage')) {
+    const withImg = validImages.filter((u) => u !== '').length
+    console.log(`🖼️  其中带首图 ${withImg} 条 / 无图 ${valid.length - withImg} 条`)
+  }
   if (skipped.length) {
     console.log('\n⏭️  跳过明细:')
     skipped.forEach((s) => console.log(`  行${s.line} [${s.reason}] ${s.name}`))
@@ -200,6 +206,28 @@ async function main() {
   console.log(`\n💾 开始写入 ${valid.length} 条...`)
   const saved = await repo.save(valid)
   console.log(`✅ 成功导入 ${saved.length} 个场地`)
+
+  // 挂首图：CSV 若带 firstImage 列，导入后写入 venue_image（sort=0，归属管理员 id=1）
+  let attached = 0
+  const imgErrors: string[] = []
+  if (headers.includes('firstImage')) {
+    for (let i = 0; i < saved.length; i++) {
+      const url = validImages[i]
+      if (!url) continue
+      try {
+        await ds.query(
+          `INSERT INTO venue_image ("venueId", "userId", url, sort) VALUES ($1, $2, $3, $4)`,
+          [saved[i].id, 1, url, 0],
+        )
+        attached++
+      } catch (e) {
+        imgErrors.push(`${saved[i].name}: ${e instanceof Error ? e.message : String(e)}`)
+      }
+    }
+    console.log(`🖼️  挂首图 ${attached} 张，失败 ${imgErrors.length} 张`)
+    imgErrors.slice(0, 10).forEach((m) => console.log(`   ! ${m}`))
+  }
+
   saved.forEach((v, idx) => console.log(`  ${idx + 1}. ${v.name} (ID: ${v.id})`))
   await ds.destroy()
 }
