@@ -24,7 +24,7 @@ function buildDataSourceOptions(): DataSourceOptions {
     const ssl =
       (process.env.DB_SSL || '').toLowerCase() === 'true'
         ? { rejectUnauthorized: false }
-        : undefined
+        : (false as any)
     return {
       ...common,
       url: dbUrl,
