@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+燊海森林千城足球场,football,510300,510302,丹桂南大街与卧龙大道交叉口东南400米,104.775225,29.306225,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+青鸟盛地足球公园(自贡店),football,510300,510302,汇川路282号,104.783677,29.325244,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+自贡博锐足球公园,football,510300,510302,汇川路1699号万达广场(自贡汇川路店),104.749479,29.329931,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+普润足球场,football,510300,510302,普润足营销中心旁,104.745991,29.313744,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+春风九里足球场,football,510300,510304,蓝润·春风九里东南侧220米,104.803135,29.395092,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+楷旋蔚来·博锐体育足球俱乐部,football,510300,510302,通达支路98号,104.781795,29.328778,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+青鵟足球青训(汇东公园店),football,510300,510302,汇东公园,104.772825,29.329525,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

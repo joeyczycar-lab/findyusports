@@ -1,0 +1,12 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+黄官三队篮球场,basketball,530400,530402,黄官三组31幢,102.514007,24.345128,,,,,,,,,,,,true,,,,,,,,,,,,
+筑梦少儿篮球,basketball,530400,530402,珊瑚路107号,102.541144,24.36102,,,,,,,,,19116257451,,,true,,,,08:00-20:00,,,,,,,,
+加齐篮球馆,basketball,530400,530402,大营街公园路映月潭休闲文化中心(西南角),102.493825,24.339025,,,,,,,,,,,,true,,,,,,,,,,,,
+三街村BA篮球场,basketball,530400,530403,117乡道与九早段交叉口东南220米,102.732122,24.302453,,,,,,,,,,,,true,,,,,,,,,,,,
+迈克飞人少儿篮球俱乐部(通海店),basketball,530400,530423,仁和巷7号,102.765503,24.106416,,,参考人均25元,,,,,,,,,true,,,,08:30-21:00,,,,,,,,
+峨山拼搏篮球俱乐部,basketball,530400,530426,双江街道索玛商业广场,102.406564,24.17204,,,,,,,,,,,,true,,,,,,,,,,,,
+启航篮球,basketball,530400,530403,浪广路与宝凤路交叉口东北160米,102.747875,24.298275,,,,,,,,,,,,true,,,,,,,,,,,,
+通海小篮球俱乐部,basketball,530400,530423,秀山街道秀山西路201号,102.743675,24.115275,,,,,,,,,,,,true,,,,,,,,,,,,
+青龙村篮球场,basketball,530400,530425,六街街道办事处二街居民委员会青龙村,102.231526,24.853697,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+小营篮球场,basketball,530400,530425,,102.184975,24.678275,,,,,,,,,,,,true,,,,,,,,,,,,
+AZ篮球公园(暂停营业),basketball,530400,530428,澧江路10号江东公园内,102.011332,23.597044,,,,,,,,,17868923203;18787723627,,,true,,,,08:00-22:00,,,,,,,,

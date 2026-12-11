@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+汉中耐思青少年足球俱乐部,football,610700,610702,天汉大桥桥头与湿地公园交汇辅路进入,107.023722,33.051784,,,,,,,,,,,,true,,,5人制、7人制,08:00-20:30,,,,,,,,
+汉中永安青少年足球俱乐部,football,610700,610702,汉南路与南一环路交叉口南80米,107.053307,33.064742,,,,,,,,,,,,true,,,5人制、7人制,08:30-21:00,,,,,,,,
+河滨运动公园足球场,football,610700,610724,张家营附近,107.78925,32.99882,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+汉中市南郑区青少年足球俱乐部,football,610700,610703,惠丰南路138号,107.0119,33.023272,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

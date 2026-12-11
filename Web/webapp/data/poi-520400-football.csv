@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+澜峰五人制足球场,football,520400,520402,安顺三优幼儿园北门西60米,105.920564,26.251537,,,参考人均20元,,,,,,0851-33255523,,,true,,,5人制,09:00-24:00,,,,,,,,
+紫云自治县五峰街道惠城竞技足球场,football,520400,520425,旱带路102号,106.064625,25.763675,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+县二中足球场,football,520400,520425,县前街与包包街交叉口西南220米,106.081035,25.748985,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+平坝风暴足球俱乐部,football,520400,520403,环宇小区西门西南100米,106.254725,26.398825,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

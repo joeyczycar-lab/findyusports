@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+派球足球公园,football,530400,530402,李棋街道金州社区1组命官营玉湖公馆空地800平场地,102.547485,24.366222,,,参考人均362元,,,,,,13038666624,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+芒果香香香足球俱乐部,football,530400,530428,红旗路,102.004057,23.585617,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+云南玉昆足球俱乐部,football,530400,530402,山水西路与凤凰路交叉口东500米,102.563092,24.340026,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

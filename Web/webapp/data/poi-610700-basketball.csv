@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+才赋星发展中心,basketball,610700,610702,中交·滨江国际,106.999948,33.067023,,,参考人均50元,,,,,,17791082462,,,true,,,,18:00-24:00,,,,,,,,
+东方启明星青少儿篮球(汉辉购物中心店),basketball,610700,610703,大河坎艺苑路东段蜀汉大都会汉辉购物中心三楼,107.037989,33.033218,,,参考人均101元,,,,,,13093909393,,,true,,,,09:00-22:00,,,,,,,,
+康家营村篮球场,basketball,610700,610703,康家营社区居民委员会南侧140米,107.014875,33.024325,,,,,,,,,,,,true,,,,,,,,,,,,
+汉中世纪飞鲨体育发展有限公司篮球馆,basketball,610700,610722,东环二路北段,107.338125,33.165875,,,参考人均205元,,,,,,,,,true,,,,13:00-21:00,,,,,,,,
+翠园灯光篮球场,basketball,610700,610725,勉阳街道翠园路翠园小区北门,106.679889,33.166837,,,参考人均22元,,,,,,13891670388,,,true,,,,周一，周三 09:00-12:00，18:30-22:00,,,,,,,,
+乘风体育篮球俱乐部,basketball,610700,610722,汉白路87号,107.313346,33.135308,,,,,,,,,,,,true,,,,08:00-18:30,,,,,,,,
+沔洲篮球馆,basketball,610700,610725,黄龙大道与汉江路交叉口东160米,106.692556,33.159326,,,,,,,,,,,,true,,,,,,,,,,,,
