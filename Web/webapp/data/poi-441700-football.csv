@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+绿地体育公园,football,441700,441702,站东横路与站前路交叉路口往北约220米,111.996462,21.815003,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+鸳鸯湖足球场,football,441700,441702,新江东路,111.995825,21.848975,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+前海足球场,football,441700,441721,前海村前海足球场,111.538215,21.523749,,,,,,,,,,,,true,,,5人制、7人制,14:00-23:00,,,,,,,,
+阳江市体育馆-足球场,football,441700,441702,新江北路与中珠路交叉口东北160米,111.989378,21.873528,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+麻雀山足球场,football,441700,441704,麻雀山,112.029175,21.869025,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

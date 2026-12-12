@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+平浪足球运动场,football,450400,450405,舜帝大道1号(平浪小区4栋旁),111.260744,23.496665,,,,,,,,,18579887864,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+良垌村足球场,football,450400,450422,太平镇良垌村(良垌村大鱼塘旁),110.755465,23.639686,,,,,,,,,,,,true,,,5人制、7人制,08:00-20:00,,,,,,,,
+苍梧县石桥镇东安社区足球场,football,450400,450421,207国道,111.541794,23.88499,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+青松一刻足球谷,football,450400,450406,184县道(交村驿站对面),111.308966,23.312908,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+十排足球场,football,450400,450423,,110.537113,24.220391,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,

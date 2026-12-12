@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+聊城传奇绿业春足球青训俱乐部,football,371500,371502,正信机动车检测中心,116.072251,36.460199,,,,,,,,,16606351171,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+恒奥足球公园,football,371500,371502,东昌东路开发区转盘旁,116.022717,36.45631,,,,,,,,,18063545868,,,true,,,5人制、7人制,07:00-21:00,,,,,,,,
+莘县奥林匹克广场足球场,football,371500,371522,奥林匹克广场,115.652946,36.22172,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+体育公园足球场,football,371500,371502,柳园路与松桂大街交叉口西北160米,115.988575,36.412125,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+凌锋足球俱乐部,football,371500,371581,新华街道站前路博采花卉东100米电商工业园内,115.736309,36.839151,,,参考人均43元,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+聊城至秦足球俱乐部,football,371500,371502,徒骇河滨河大道与光岳路交叉口东140米,116.030549,36.469543,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

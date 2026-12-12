@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+道东街道滨河社区足球场,football,341300,341302,沱水路与竹林路交叉口西200米,117.006775,33.642825,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+萧县速迈足球公园,football,341300,341322,新苗幼儿园东170米,116.972325,34.189775,,,,,,,,,18726333797,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+宿州小将足球俱乐部(总部),football,341300,341302,雪枫公园附近,116.988143,33.646716,,,,,,,,,17755799911,,,true,,,5人制、7人制,09:00-20:00,,,,,,,,
