@@ -4,6 +4,7 @@ import { fallbackImage } from '@/lib/placeholder'
 import TicketBanner from '@/components/TicketBanner'
 import HeroSearch from '@/components/HeroSearch'
 import MobileHome from '@/components/MobileHome'
+import VenueImage from '@/components/VenueImage'
 
 // 首页场地数据使用短期缓存（60 秒）以减轻后端压力、加快页面响应
 const VENUE_REVALIDATE_SECONDS = 60
@@ -294,18 +295,14 @@ export default async function HomePage() {
                 <Link key={venue.id} href={`/venues/${venue.id}`} className="group relative bg-white overflow-hidden" style={{ borderRadius: '4px' }}>
                   {/* 大图展示 */}
                   <div className="relative h-[400px] bg-gray-100 overflow-hidden">
-                    <img
-                      src={firstImage || fallbackImage(venue.sportType)}
+                    <VenueImage
+                      src={firstImage}
+                      fallback={fallbackImage(venue.sportType)}
                       alt={venue.name}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       loading={isAboveFold ? 'eager' : 'lazy'}
                       decoding="async"
                       fetchPriority={isAboveFold ? 'high' : undefined}
-                      onError={(e) => {
-                        const t = e.target as HTMLImageElement
-                        const fb = fallbackImage(venue.sportType)
-                        if (!t.src.endsWith(fb)) t.src = fb
-                      }}
                     />
                     {/* Nike 风格：白色按钮覆盖在图片左下角 */}
                     <div className="absolute bottom-6 left-6">
@@ -351,16 +348,12 @@ export default async function HomePage() {
                 return (
                   <Link key={venue.id} href={`/venues/${venue.id}`} className="group relative bg-white overflow-hidden" style={{ borderRadius: '4px' }}>
                     <div className="relative h-[320px] bg-gray-100 overflow-hidden">
-                      <img
-                        src={firstImage || fallbackImage('basketball')}
+                      <VenueImage
+                        src={firstImage}
+                        fallback={fallbackImage('basketball')}
                         alt={venue.name}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
-                        onError={(e) => {
-                          const t = e.target as HTMLImageElement
-                          const fb = fallbackImage('basketball')
-                          if (!t.src.endsWith(fb)) t.src = fb
-                        }}
                       />
                       {/* Nike 风格：白色按钮 */}
                       <div className="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -403,16 +396,12 @@ export default async function HomePage() {
                 return (
                   <Link key={venue.id} href={`/venues/${venue.id}`} className="group relative bg-white overflow-hidden" style={{ borderRadius: '4px' }}>
                     <div className="relative h-[320px] bg-gray-100 overflow-hidden">
-                      <img
-                        src={firstImage || fallbackImage('football')}
+                      <VenueImage
+                        src={firstImage}
+                        fallback={fallbackImage('football')}
                         alt={venue.name}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
-                        onError={(e) => {
-                          const t = e.target as HTMLImageElement
-                          const fb = fallbackImage('football')
-                          if (!t.src.endsWith(fb)) t.src = fb
-                        }}
                       />
                       {/* Nike 风格：白色按钮 */}
                       <div className="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
