@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+东江湾公园足球场,football,441600,441602,东江湾公园(东北角),114.730038,23.759711,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:30,,,,,,,,
+白鹭岛足球场,football,441600,441602,白鹭岛公园东南侧,114.677768,23.620643,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+广联足球俱乐部,football,441600,441622,长安路与文明路交叉口东南80米,115.258284,24.102581,,,,,,,,,,,,true,,,5人制、7人制,09:30-21:00,,,,,,,,
+仙塘公园足球场,football,441600,441625,仙塘公园(东北角),114.774425,23.822545,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,

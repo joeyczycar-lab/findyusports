@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+田东那平足球场,football,451000,451022,庆平路312号,107.119375,23.583625,,,,,,,,,,,,true,,,5人制、7人制,09:00-22:30,,,,,,,,
+西林县足球场,football,451000,451030,福景巷与新兴北路交叉口北180米,105.095175,24.505075,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+田阳房建足球俱乐部,football,451000,451003,百东路与中山街交叉口西北500米,106.920439,23.7446,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+靖西市漓泉特醇文化足球场,football,451000,451081,三元路257号,106.429323,23.139912,,,,,,,,,15278659720,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+雷鲁屯足球场,football,451000,451082,体育北路与人民路交叉口西120米,107.586975,23.334525,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

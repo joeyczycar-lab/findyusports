@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+灵山体育馆足球场,football,450700,450721,新光路295号附近,109.2974,22.406458,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+足球场,football,450700,450722,金浦大街10号,109.547742,22.259803,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+足球场,football,450700,450721,007乡道,109.359305,22.471573,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+灵中足球场,football,450700,450721,六峰路与海岩路交叉口东220米,109.282288,22.411748,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+欢乐世界足球场,football,450700,450721,万成·天和御景东南侧80米,109.285975,22.422525,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
