@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+十里花溪湿地公园足球场,football,360300,360302,十里花溪湿地公园,113.866956,27.580752,,,,,,,,,,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+聚龙公园足球场,football,360300,360302,武功山中大道83号26,113.858335,27.657022,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+龙洞山足球场,football,360300,360322,S89(萍洪高速),113.773756,27.858717,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+小埠足球场,football,360300,360322,桐木镇小埠村,113.890568,27.977926,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+交警支队足球场,football,360300,360302,武功山中大道辅路与玉泉路交叉口南200米,113.890075,27.648225,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+逐梦未来足球俱乐部,football,360300,360302,观泉南路辅路与兴贤东路交叉口东南300米,113.897523,27.666268,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+点石足球俱乐部,football,360300,360321,永福路与文峰路交叉口东北100米,113.957497,27.135258,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

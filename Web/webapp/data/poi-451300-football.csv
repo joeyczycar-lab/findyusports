@@ -1,0 +1,3 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+县府足球场,football,451300,451322,平安大道与金象路交叉口东北100米,109.706335,23.973452,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+寺村联刀足球俱乐部,football,451300,451322,象桐新街与二中路交叉口北180米,109.841275,23.971425,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

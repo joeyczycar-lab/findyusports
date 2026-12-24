@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+环江足球场,football,451200,451226,经三路与纬四路交叉口东160米,108.254287,24.822331,,,,,,,,,,,,true,,,5人制、7人制,06:30-08:30 18:30-21:30,,,,,,,,
+康家足球场,football,451200,451228,迎晖街38号,108.101671,23.930819,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+江龙足球场,football,451200,451202,乾霄路与西环路交叉口东300米,108.048875,24.677275,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

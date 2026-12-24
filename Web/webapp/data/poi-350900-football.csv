@@ -1,0 +1,3 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+福安市甘棠足球俱乐部,football,350900,350981,农贸市场小区4幢131D,119.634751,26.913234,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+周宁三中足球场,football,350900,350925,十里街74号(和谐大道),119.302625,27.115975,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
