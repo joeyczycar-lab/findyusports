@@ -1,0 +1,3 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+平桂足球场,football,451100,451103,公园西路,111.480111,24.459609,,,参考人均65元,,,,,,0774-8838576,,,true,,,5人制、7人制,06:00-22:00,,,,,,,,
+足球场,football,451100,451123,黄竹山村附近,111.392879,24.942641,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,

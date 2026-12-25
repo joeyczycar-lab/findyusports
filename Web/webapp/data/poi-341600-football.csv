@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+蒙城县经济开发区社会足球场,football,341600,341622,庄子大道333号,116.570686,33.182349,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+蒙城县漆园街道足球场,football,341600,341622,尉迟大道s305号,116.585125,33.299625,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+蒙城县涡河公园足球场,football,341600,341622,蒙城涡河公园(一期),116.591825,33.261725,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,

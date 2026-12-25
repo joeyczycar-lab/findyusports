@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+加速度足球俱乐部,football,371600,371681,黄山街道加速度足球俱乐部,117.77126,36.851814,,,参考人均65元,,,,,,13696305559;18006392067,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+志刚足球,football,371600,371681,黄山二路1号-145,117.754392,36.877392,,,,,,,,,,,,true,,,5人制、7人制,08:30-21:00,,,,,,,,
+滨州市亿梦足球俱乐部有限公司,football,371600,371602,市西街道黄河二路以南渤海十二路以西中鼎大厦,117.991173,37.371308,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+山东嘉然足球俱乐部有限公司,football,371600,371625,胜利二路与博城三路交叉口西北220米,118.129075,37.151575,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

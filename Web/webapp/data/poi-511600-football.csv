@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+广安市城市体育公园足球场,football,511600,511602,体育公园,106.658577,30.441393,,,,,,,,,,,,true,,,5人制、7人制,08:30-12:00 14:30-21:30,,,,,,,,
+玉兔山公园足球场,football,511600,511602,枣山街道四方街1号玉兔公园(东北角),106.619005,30.452966,,,,,,,,,,,,true,,,5人制、7人制,08:30-12:00 14:00-18:00 19:00-23:00,,,,,,,,
+论道足球,football,511600,511602,环溪一路与富源街交叉口东60米,106.625421,30.466738,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+眉山大熊体育室内五人制足球馆,football,511400,511402,文忠街北延段88号美信孵化园5号仓库,103.836657,30.085749,,,,,,,,true,18180024666,,,true,,,5人制,09:00-22:00,,,,,,,,
+小型足球场,football,511400,511402,眉州大道124号,103.826875,30.075817,,,,,,,,,,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+小小虎足球俱乐部,football,511400,511421,文林街道阳光路102号美好阳光2栋5层,104.145439,29.994291,,,,,,,,,18080836015,,,true,,,5人制、7人制,08:30-21:30,,,,,,,,
+东坡岛青橄榄足球青训中心,football,511400,511402,芳草街与苏洵路交叉口东坡体育公园,103.860587,30.05151,,,,,,,,,,,,true,,,5人制、7人制,09:00-21:00,,,,,,,,
+万科足球场,football,511400,511402,渔乐路西段与寻江路交叉口西北240米,103.85743,30.030798,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+洪雅县星途足球俱乐部,football,511400,511423,洪雅县民政局斜对面,103.368446,29.91413,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
