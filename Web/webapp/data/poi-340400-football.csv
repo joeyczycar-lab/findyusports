@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+凤台县青少年足球俱乐部,football,340400,340421,农水路1号,116.732215,32.704821,,,,,,,,,13905546362,,,true,,,5人制、7人制,08:00-18:00,,,,,,,,
+花园八人制足球场,football,340400,340422,正阳关路与紫金路交叉口,116.78756,32.557566,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+河畔小区足球场,football,340400,340403,预制厂巷与田东路交叉口东南300米,117.056175,32.662875,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+安徽淮锋足球俱乐部,football,340400,340404,004乡道与卧龙山路交叉口西北260米,116.849775,32.593775,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+凤台县口袋公园足球场,football,340400,340421,西九路114号凤台县口袋公园,116.694024,32.702383,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+山南E水系公园东足球场,football,340400,340403,E水系带状公园内(南侧),117.017425,32.594599,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

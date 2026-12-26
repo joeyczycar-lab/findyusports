@@ -1,0 +1,11 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+飓风篮球馆,basketball,222400,222401,光进街8号中天文化园,129.536931,42.90639,,,参考人均184元,,,,,,0433-2830948;18443333755,,,true,,,,09:00-21:00,,,,,,,,
+慧星篮球俱乐部,basketball,222400,222401,太平街243-2号,129.519611,42.924647,,,,,,,,,15526721999,,,true,,,,09:00-21:00,,,,,,,,
+阳光体育篮球俱乐部,basketball,222400,222401,新丰街与长白山西路辅路交叉口南200米,129.485409,42.890627,,,,,,,,,,,,true,,,,07:00-21:00,,,,,,,,
+泓振篮球,basketball,222400,222401,局子街北侧平安一队,129.493622,42.954526,,,参考人均178元,,,,,,15944325592,,,true,,,,09:00-21:00,,,,,,,,
+延少篮球馆,basketball,222400,222401,长白山东路888号,129.53983,42.89585,,,参考人均214元,,,,,,18744300505,,,true,,,,08:00-21:00,,,,,,,,
+珲春市东北虎篮球俱乐部,basketball,222400,222404,五环豪庭小区内物业管理中心一楼,130.368766,42.86549,,,参考人均17元,,,,,,15834791771,,,true,,,,05:00-22:30,,,,,,,,
+启航篮球馆,basketball,222400,222406,民乐街35号,129.01147,42.53897,,,,,,,,,,,,true,,,,,,,,,,,,
+古城篮球场,basketball,222400,222404,1400县道,130.262861,42.820957,,,,,,,,,,,,true,,,,,,,,,,,,
+新东方篮球馆,basketball,222400,222404,口岸大路与明盛街交叉口北100米,130.359475,42.853125,,,,,,,,,,,,true,,,,,,,,,,,,
+东北虎篮球,basketball,222400,222404,文化路与龙源西街交叉口西南100米,130.363446,42.869233,,,,,,,,,,,,true,,,,,,,,,,,,

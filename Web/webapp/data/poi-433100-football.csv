@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+湘西湘成足球俱乐部,football,433100,433101,丹桂路,109.71407,28.278812,,,,,,,,,17769438881,,,true,,,5人制、7人制,09:00-24:00,,,,,,,,
+永顺县永晟足球俱乐部,football,433100,433127,永顺大道222号,109.857191,28.984404,,,,,,,,,16686355556,,,true,,,5人制、7人制,09:00-23:00,,,,,,,,
+大庭村足球场,football,433100,433101,乾州街道大庭村村部,109.727228,28.251003,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
