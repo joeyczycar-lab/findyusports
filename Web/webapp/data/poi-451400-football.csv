@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+龙腾足球场(金鸡山),football,451400,451402,金鸡山森林公园,107.385716,22.363373,,,参考人均65元,,,,,,,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+天等县星小子足球场,football,451400,451425,思源路,107.13584,23.060561,,,,,,,,,,,,true,,,5人制、7人制,09:00-12:00 14:00-22:00,,,,,,,,
+超越足球俱乐部,football,451400,451402,龙胤财富广场北门旁,107.371369,22.382535,,,,,,,,,,,,true,,,5人制、7人制,09:00-18:00,,,,,,,,
+木州体育园足球场,football,451400,451422,花山路1号,107.053449,22.182968,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+新宁一中田径运动场,football,451400,451421,新宁路与福隆路交叉口西300米,107.910731,22.644996,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

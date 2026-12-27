@@ -1,0 +1,10 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+飞少篮球馆,basketball,150500,150502,四季乐园北门西侧停车场内门朝东开,122.278948,43.660616,,,参考人均40元,,,,,,18604858002,,,true,,,,10:00-21:00,,,,,,,,
+小虎篮球(交通路店),basketball,150500,150502,西苑三区西门北130米,122.257542,43.621654,,,参考人均17元,,,,,,15547598599,,,true,,,,08:00-21:00,,,,,,,,
+小飞侠少儿体适能篮球(金都国际店),basketball,150500,150502,德润园小区南门对面金都国际C座北门,122.240539,43.659881,,,,,,,,,15304759000,,,true,,,,09:00-21:00,,,,,,,,
+通辽市市民公园-篮球场,basketball,150500,150502,通辽市市民公园,122.242475,43.656725,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+飞少篮球,basketball,150500,150502,百花新城牡丹园东门南侧商铺,122.27604,43.621303,,,参考人均93元,,,,,,18611758805,,,true,,,,08:00-21:00,,,,,,,,
+篮球联盟,basketball,150500,150502,清沟东街与建国北路交叉口东80米,122.265798,43.669488,,,,,,,,,,,,true,,,,,,,,,,,,
+小飞侠少儿体适能篮球馆(丽水公馆店),basketball,150500,150502,丽水公馆东南门西50米,122.258926,43.612565,,,,,,,,,,,,true,,,,08:30-20:30,,,,,,,,
+七号篮球馆,basketball,150500,150521,中国石油宝龙山第1加油站西侧50米,122.746743,44.011421,,,,,,,,,,,,true,,,,,,,,,,,,
+AJ篮球,basketball,150500,150526,鲁北镇罕山街西段炮台山花园小区北门斜对面安博宾馆门洞里西侧,120.890757,44.563356,,,,,,,,,,,,true,,,,,,,,,,,,

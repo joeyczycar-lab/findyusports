@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+五人制足球场,football,330800,330822,芳村镇,118.725393,29.166211,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+东湖凉亭足球场,football,330800,330803,莲花镇东湖村东湖凉亭,119.035231,29.099424,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+海鸟足球,football,330800,330881,县河西路与中山路交叉口北260米,118.625395,28.739596,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+滨江村足球场,football,330800,330802,东滨路与崇文路交叉口北200米,118.918025,28.902175,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

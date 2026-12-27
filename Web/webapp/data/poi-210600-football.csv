@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+丰源气膜足球基地,football,210600,210604,九连城下尖村五组,124.479994,40.1865,,,参考人均65元,,,,,,13470028228;15141505808,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+志愿军公园足球场,football,210600,210604,滨江东路50号志愿军公园(西南角),124.429025,40.146425,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+万丞足球俱乐部(二部),football,210600,210624,天桥沟路99-1号,124.772347,40.734164,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+青友足球俱乐部(丹东店),football,210600,210603,银河大街与国祥路交叉口北220米,124.365475,40.018025,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
