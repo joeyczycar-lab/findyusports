@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+足球小镇足球场,football,522700,522701,,107.610037,26.162819,,,参考人均65元,,,,,,13250509966,,,true,,,5人制、7人制,09:00-17:00,,,,,,,,
+都匀市博燃足球场,football,522700,522701,斗篷山路287号,107.509966,26.309638,,,参考人均65元,,,,,,17886159936,,,true,,,5人制、7人制,08:00-23:00,,,,,,,,
+老朋友足球俱乐部,football,522700,522731,惠水县蒙江街道涟江北路碧桂园H段212号,106.667215,26.142743,,,参考人均114元,,,,,,18985759787,,,true,,,5人制、7人制,10:00-21:00,,,,,,,,
+独山县青草足球俱乐部,football,522700,522726,中华北路249号,107.546067,25.839119,,,,,,,,,18798283149,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+凤亭乡足球场,football,522700,522728,,106.790984,25.232892,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+兰星足球俱乐部,football,140500,140502,龙山南路1号,112.885753,35.444985,,,,,,,,,18035617777,,,true,,,5人制、7人制,09:00-22:00,,,,,,,,
+龙洞山足球场,football,140500,140502,迎宾路与龙山北路交叉口南440米,112.885568,35.445423,,,,,,,,,16636166610,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+晋青超室内足球馆,football,140500,140525,208国道12-1号,112.820049,35.446417,,,,,,,,true,,,,true,,,5人制、7人制,,,,,,,,,
+巨鹿足球俱乐部,football,140500,140502,东大街301号,112.844248,35.506434,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+凤城镇足球场,football,140500,140522,新阳东街28号裕华建材市场(新阳东街店),112.418325,35.484675,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

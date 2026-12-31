@@ -1,0 +1,8 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+浩杰少儿篮球俱乐部,basketball,630200,630202,引胜路与古城大街交叉口东南40米,102.409875,36.481025,,,,,,,,,,,,true,,,,,,,,,,,,
+民和优人篮球公园,basketball,630200,630222,川口镇湟水桥头,102.812892,36.334845,,,,,,,,,18197235670,,,true,,,,10:00-23:00,,,,,,,,
+奔跑篮球公园,basketball,630200,630222,川海大桥平安路2124号附近安通嘉苑向北400米(109国道方向),102.842997,36.348058,,,参考人均66元,,,,,,,,,true,,,,,,,,,,,,
+玖零篮球馆,basketball,630200,630224,伊源盛鼎生态园西南门旁,102.249575,36.114575,,,,,,,,,,,,true,,,,,,,,,,,,
+零点篮球中心,basketball,630200,630224,民主路与育英路交叉口西南60米,102.031643,36.016773,,,,,,,,,13099105456,,,true,,,,10:00-23:00,,,,,,,,
+中川乡河东村篮球广场,basketball,630200,630222,川亭公路,102.818181,35.91753,,,,,,,,,,,,true,,,,,,,,,,,,
+八零馆篮球俱乐部,basketball,630200,630225,滨河路与天池路交叉口东北320米,102.496337,35.854359,,,,,,,,,,,,true,,,,,,,,,,,,

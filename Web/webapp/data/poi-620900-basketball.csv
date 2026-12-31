@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+十一区篮球俱乐部,basketball,620900,620902,公园路125号9号厂区,98.530229,39.740601,,,,,,,,,18509371111,,,true,,,,13:00-22:30,,,,,,,,
+童程青少儿篮球馆,basketball,620900,620902,中天岁月魔方12号楼3-1号门店,98.478425,39.733225,,,,,,,,,,,,true,,,,08:30-21:30,,,,,,,,
+亦知行体育篮球综训馆,basketball,620900,620902,飞翔路与解放路辅路交叉口东南180米,98.510093,39.722255,,,,,,,,,,,,true,,,,09:00-22:00,,,,,,,,

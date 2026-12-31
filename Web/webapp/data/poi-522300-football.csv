@@ -1,0 +1,9 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+兴义市鲁屯足球小镇1号场,football,522300,522301,兴义市高新区足球小镇1号足球场,105.145725,25.158025,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+林城之星足球青训基地,football,522300,522301,民航大道45号,104.934443,25.075516,,,,,,,,,17585562818,,,true,,,5人制、7人制,,,,,,,,,
+望谟县足球场,football,522300,522326,解放路789号,106.098975,25.181975,,,参考人均65元,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+五人制足球场,football,522300,522301,桔山中央湿地公园(东北角),104.924757,25.120211,,,,,,,,,,,,true,,,5人制,,,,,,,,,
+兴义市高新区足球小镇4号足球场,football,522300,522301,兴义市高新区足球小镇4号,105.080823,25.188744,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+贵州省黔西南布依族苗族自治州兴义市高新区足球小镇2号足球场,football,522300,522301,黔西南运动旅居康养小镇2号球场,105.14238,25.150468,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+星川足撞球俱乐部,football,522300,522324,抗战路与致富巷交叉口东南100米,105.224576,25.835459,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+隆城小将足球俱乐部,football,522300,522324,莲湖路与育才路交叉口西北40米,105.224475,25.837575,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
