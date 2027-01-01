@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+淠河国家水利风景区足球场,football,341500,341503,淠河国家水利风景区,116.491955,31.77919,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+六安众壹足球俱乐部,football,341500,341502,金水湾体育公园(西南角),116.520205,31.755964,,,,,,,,,,,,true,,,5人制、7人制,09:00-18:00,,,,,,,,
+星运足球基地,football,341500,341502,中店乡汪神村,116.557858,31.657266,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+金润足球场,football,341500,341524,江天路144号,115.945443,31.726715,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+东西溪乡足球场,football,341500,341525,332省道与太阳路交叉口东北320米,116.424464,31.217123,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+笼式足球场,football,211400,211421,滨河公园(西北角),120.339188,40.35017,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+渤船家园-足球场,football,211400,211403,海飞路与龙绣街交叉口东260米,120.853237,40.727321,,,,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+渤海造船足球场,football,211400,211403,渤船宾馆北侧230米,120.98717,40.726192,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,

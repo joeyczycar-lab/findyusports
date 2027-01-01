@@ -1,0 +1,4 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+羚城体育篮球馆,basketball,623000,623001,当周街道通钦街颐和大酒店地下室玻璃房,102.910243,34.968207,,,参考人均66元,,,,,,13893939330,,,true,,,,12:00-03:00,,,,,,,,
+文史楼篮球场,basketball,623000,623001,知合玛路与弘仁路交叉口西南400米,102.892875,34.957875,,,,,,,,,,,,true,,,,,,,,,,,,
+曼巴篮球馆(暂停营业),basketball,623000,623001,通钦街739号,102.919275,34.978425,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,

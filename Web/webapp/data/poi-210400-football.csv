@@ -1,0 +1,6 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+河滩公园足球场,football,210400,210403,浑河逸境西北侧360米,124.02951,41.872601,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
+抚顺传承足球场,football,210400,210411,沈抚公路附近,123.837005,41.889023,,,,,,,,,15842330789,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,
+高湾568庄园足球场,football,210400,210404,高新路,123.757213,41.863866,,,,,,,,,13841396611,,,true,,,5人制、7人制,,,,,,,,,
+健娱乐足球基地,football,210400,210402,略阳街与礼泉路交叉口东南340米,123.944667,41.869151,,,,,,,,,,,,true,,,5人制、7人制,08:00-21:00,,,,,,,,
+卓跃笼式足球,football,210400,210411,永安小区东1门旁,123.91199,41.878636,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
