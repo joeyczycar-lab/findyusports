@@ -1,0 +1,2 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+南山公园足球场,football,141100,141125,柳林镇南山公园半山腰,110.892518,37.425676,,,,,,,,,15810412585,,,true,,,5人制、7人制,06:00-22:00,,,,,,,,

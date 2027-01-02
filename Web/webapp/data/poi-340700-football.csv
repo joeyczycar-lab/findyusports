@@ -1,0 +1,2 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+天井湖景区-足球场,football,340700,340705,长江西路1929号天井湖风景区内天井湖风景区,117.803029,30.938824,,,参考人均65元,,,,,,,,,true,,,5人制、7人制,周一至周日 00:00-24:00,,,,,,,,

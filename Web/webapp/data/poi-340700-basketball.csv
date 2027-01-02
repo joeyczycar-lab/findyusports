@@ -1,0 +1,12 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+太空人少儿篮球馆(八佰伴店),basketball,340700,340705,石城大道2393号嘉华生活广场2层010-12,117.836523,30.949099,,,参考人均50元,,,,,,13061970062,,,true,,,,09:00-21:00,,,,,,,,
+邻嘉城运·北斗篮球场,basketball,340700,340705,北斗西路北斗星城西侧,117.813318,30.946124,,,,,,,,,0562-5859209,,,true,,,,,,,,,,,,
+小虎篮球,basketball,340700,340705,翠湖一路2626号弘宇嘉城3栋,117.83836,30.94687,,,参考人均137元,,,,,,,,,true,,,,09:00-21:30,,,,,,,,
+宇宸篮球,basketball,340700,340705,石城大道686号申客隆超市3楼,117.818995,30.9306,,,,,,,,,17733307779,,,true,,,,08:00-22:00,,,,,,,,
+西湖公园篮球场,basketball,340700,340705,翠湖六路东段1899号西湖城市湿地公园(东南角),117.866642,30.969174,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+滨江生态体育公园-篮球场,basketball,340700,340705,X018(滨江大道)滨江生态体育公园(西南角),117.764375,30.915025,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+新迹篮球俱乐部,basketball,340700,340705,喜庆广场,117.820024,30.950542,,,,,,,,,,,,true,,,,,,,,,,,,
+21篮球,basketball,340700,340705,石城大道中段599号铜陵万达广场1F层,117.830925,30.944975,,,,,,,,,,,,true,,,,,,,,,,,,
+天井湖南湖景区-篮球场,basketball,340700,340705,五松镇井湖路天井湖南湖景区(西北角),117.787625,30.944925,,,,,,,,,,,,true,,,,,,,,,,,,
+滨江生态体育公园-篮球场,basketball,340700,340705,X018(滨江大道)滨江生态体育公园(东北角),117.770112,30.923283,,,,,,,,,,,,true,,,,,,,,,,,,
+官塘小区篮球场,basketball,340700,340706,334省道与大明寺路交叉口西北220米,117.958075,30.942525,,,,,,,,,,,,true,,,,,,,,,,,,

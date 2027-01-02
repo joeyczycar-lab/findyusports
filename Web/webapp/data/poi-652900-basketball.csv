@@ -1,0 +1,7 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+天纵体育篮球馆,basketball,652900,652901,红桥街道双拥社区兴业街六号星睿生活广场(原特色食品园)内铺101-3号商铺,80.248294,41.18223,,,参考人均66元,,,,,,,,,true,,,,08:30-24:00,,,,,,,,
+龙潭湖公园篮球场,basketball,652900,652901,龙潭湖公园,80.249275,41.188225,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+凯乐芙篮球特训营,basketball,652900,652901,北京东路与兴隆街交叉口西南200米,80.280026,41.175512,,,,,,,,,,,,true,,,,08:00-22:30,,,,,,,,
+祥林社区篮球场,basketball,652900,652922,祥林社区28巷巷口,80.330686,41.196815,,,,,,,,,,,,true,,,,周一至周日 00:00-24:00,,,,,,,,
+沙尘暴篮球馆,basketball,652900,652902,东城街道长宁路中天仓储物流园,83.033813,41.713716,,,,,,,,,19999725999,,,true,,,,13:00-23:30,,,,,,,,
+新疆蚁人篮球俱乐部,basketball,652900,652902,市新城街道阿滨嫂自助水饺库车希尔顿惠庭酒店,82.983869,41.70973,,,,,,,,,15909977151;15909977339,,,true,,,,10:30-22:00,,,,,,,,

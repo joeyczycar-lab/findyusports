@@ -1,0 +1,5 @@
+name,sportType,cityCode,districtCode,address,lng,lat,priceMin,priceMax,priceDisplay,supportsWalkIn,walkInPriceDisplay,supportsFullCourt,fullCourtPriceDisplay,indoor,contact,requiresReservation,reservationMethod,isPublic,courtCount,floorType,playersPerSide,openHours,hasLighting,hasAirConditioning,hasParking,hasFence,hasRestArea,hasShower,hasLocker,hasShop
+胡杨公园足球场,football,652900,652901,胡杨公园(东北角),80.301683,41.18438,,,参考人均65元,,,,,,,,,true,,,5人制、7人制,10:00-14:00 16:00-20:00,,,,,,,,
+新和县小球迷足球俱乐部,football,652900,652925,沙漠玫瑰B区59号店铺,82.617547,41.543275,,,,,,,,,18599046635,,,true,,,5人制、7人制,09:00-18:00,,,,,,,,
+阿克苏地区绿茵青少年足球俱乐部,football,652900,652901,解放南路辅路与团结东路交叉口西北140米,80.285905,41.17673,,,,,,,,,18997874415;18999060262,,,true,,,5人制、7人制,08:00-22:00,,,,,,,,
+凤泉公园足球场,football,652900,652901,南大街38号凤泉公园(东南角),80.28222,41.137268,,,,,,,,,,,,true,,,5人制、7人制,,,,,,,,,
